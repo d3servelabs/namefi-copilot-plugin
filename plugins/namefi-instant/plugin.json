@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "namefi-instant",
+  "version": "0.1.0",
+  "description": "Brainstorm names, check domain availability, and inspect public DNS records. No Namefi sign-in needed.",
+  "author": {
+    "name": "Namefi by D3Serve Labs Inc.",
+    "email": "support@namefi.io",
+    "url": "https://namefi.io"
+  },
+  "homepage": "https://namefi.io/agent-plugin-support",
+  "license": "MIT",
+  "keywords": [
+    "domains",
+    "domain-search",
+    "dns",
+    "namefi",
+    "mcp"
+  ]
+}

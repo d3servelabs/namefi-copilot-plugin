@@ -1,0 +1,19 @@
+{
+  "name": "namefi",
+  "owner": {
+    "name": "Namefi by D3Serve Labs Inc.",
+    "email": "support@namefi.io"
+  },
+  "metadata": {
+    "description": "Namefi domain availability and public DNS tools for Copilot.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "namefi-instant",
+      "description": "Brainstorm names, check domain availability, and inspect public DNS records. No Namefi sign-in needed.",
+      "version": "0.1.0",
+      "source": "./plugins/namefi-instant"
+    }
+  ]
+}
